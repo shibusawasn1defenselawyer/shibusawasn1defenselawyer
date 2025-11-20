@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
+ 
+<p align = "center">
+    <img src = "https://komarev.com/ghpvc/?username=shibusawasn1defenselawyer&style=plastic&color=5e0101" alt = "Profile Views"/>
 
-<!--
-**shibusawasn1defenselawyer/shibusawasn1defenselawyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 𝑺𝒉𝒊𝒃𝒖𝒔𝒂𝒘𝒂 𝒂𝒏𝒅 𝑫𝒆𝒂𝒅 𝑨𝒑𝒑𝒍𝒆 𝑵1 𝑬𝒏𝒕𝒉𝒖𝒔𝒊𝒂𝒔𝒕𝒔
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   <div align="center">
+   <img width=100% src="https://github.com/ffyodor/nasjdn/blob/main/Logo%20Musas%20Accesorios%20Minimalista%20Elegante%20(2).gif?raw=true"
+       </div>
+     
+  ##
+
+ 
+╰┈➤ 𝐂 + 𝐇 𝐎𝐊 𝐬𝐨𝐦𝐞𝐭𝐢𝐦𝐞𝐬. 𝐒𝐡𝐢𝐛𝐮𝐬𝐚𝐰𝐚 𝐋𝐨𝐯𝐞𝐫 . 𝐀𝐮𝐭𝐢𝐬𝐭𝐢𝐜  + 𝐃𝐈𝐃 + 𝐀𝐃𝐃
+𝐀𝐬𝐤 𝐟𝐨𝐫 𝐬𝐨𝐜𝐢𝐚𝐥𝐬 !
